@@ -1,0 +1,79 @@
+A.Kanishka Portfolio Details Form,
+
+ Basic Information
+
+Full Name:A kanishka
+Preferred Name:KANISHKA
+Professional Title:AI & Machine Learning
+Email:kanishkaarulpandi@gmail.com
+Phone Number:+91 9344169901
+Location:Tenkasi
+Github:https://github.com/kanishkaarulpandi-glitch
+
+ Profile Photo
+
+you can add code i will merge my image.
+
+About Me
+as per my professional title you can add.
+
+Career Objective
+
+"To become a skilled AI Engineer & data science and contribute to innovative AI solution."
+
+Education
+
+College Name:Sardar Raja College Of Engineering
+Degree:B.Tech
+Department:AI&DS
+Current Year:Final year
+CGPA:8.20
+Expected Graduation Year:May - 2027
+
+School Name:Government Higher Secondary School
+12th Percentage:75
+10th Percentage:Pass
+
+Technical Skills
+
+Programming Languages:HTML,CSS,Python,Javascript
+Tools:MS office,Microsoft power BI,MS visual studio,Anaconda Navigator,Jupyter lab
+Frameworks:AWS cloud,Agile Methodology,Devops CI/CD pipeline
+cloud platforms:AWS
+
+ProjectS
+
+Project 1:(On Going)
+Title:AI-powered resume analysis and skill recommendation system using AWS
+
+This project is an intelligent web-based application that automatically analyzes resumes and provides personalized skill recommendations to help job seekers improve their career prospects. The system uses Artificial Intelligence and Natural Language Processing (NLP) to extract key information from uploaded resumes — such as skills, experience, education, and job roles - and compare them against current industry demands to suggest missing or in-demand skills.
+
+Users can upload their resume in PDF or DOCX format, and the system instantly evaluates the content, identifies skill gaps, and recommends relevant courses, certifications, or technologies the candidate should learn. This helps bridge the gap between a candidate's current profile and the requirements of their desired job role.
+
+
+Internships
+
+Company Name:CADD center
+Role:Full stack 
+Duration:Dec-2025 to Dec-25 (15 days)`
+Description:
+Full Stack Developer is a software professional who develops both the front-end (user interface) and back-end (server, database, and application logic) of a website or web application. They can handle the complete development process from designing the user interface to managing databases and servers.
+
+Company Name:Iconic software solution pvt, ltd
+Role:Full stack website development
+Duration:Jul-2025 to Jul-25 (15 days)
+Description:
+A Full Stack Developer is a professional software developer who works on both the front-end and back-end of web applications. They are responsible for designing user interfaces, developing server-side logic, managing databases, and integrating different components of an application. Full Stack Developers use technologies such as HTML, CSS, JavaScript, React, Node.js, Python, Java, PHP, MySQL, and MongoDB to build complete and functional web solutions. They ensure that applications are efficient, responsive, secure, and user-friendly.
+
+ Certifications Name:
+
+1.Infosys Certified in Agile Methodology
+2.TN -Govt Naan Mudhalvan Certified in Frond Technologies by IBM 
+
+Portfolio Theme Preference
+
+Professional Corporate Style using minimalist eleganent design.
+
+Favorite Color:black and green
+
+
